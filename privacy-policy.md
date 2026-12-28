@@ -1,8 +1,8 @@
 # LotJitsu Privacy Policy
 
-**Version:** 1.2.2
-**Effective date:** December 2, 2026
-**Status:** Final
+**Version:** 1.2.3
+**Effective date:** [set on release day]
+**Status:** Draft
 
 This Privacy Policy explains how LotJitsu, L.L.C. ("LotJitsu," "we," "us") collects, uses, and shares information when you visit lotjitsu.com or use the LotJitsu application and related services.
 
@@ -21,6 +21,8 @@ This Privacy Policy explains how LotJitsu, L.L.C. ("LotJitsu," "we," "us") colle
 **Support conversations.** The messages you send to support, by email, through the Support form, or through Support Chat in the app, together with the name, email address, account identifier, plan and app version that let us help you.
 
 **Information from the mobile app.** The app asks for camera access only when you take a photo of a lot, and photo library access only when you choose an existing photo or save one. It does not read your other photos. If you turn on notifications, the app stores a device token so we can deliver them; the token identifies the app installation, not your location. The app does not collect your location.
+
+**Lot tags.** If you print lot tags, the company icon (logo) you upload and the business name you enter for your tags, saved so your next tags can use them, and a copy of each tag file you print.
 
 **Address lookups.** When you type an address into an address field, the text you type is sent to a lookup service to suggest matches.
 
@@ -67,6 +69,7 @@ Your catalogs are private to your account and the people you authorize to access
 - Account data: for as long as your account is open.
 - Deleted folders, catalogs, and lots: recoverable for 30 days, then permanently removed.
 - Built export packages: kept in your export history for one year.
+- Label files: kept in your history for one year.
 - Backups and logs: kept on rolling schedules and then removed.
 
 ## 7. Security
@@ -78,7 +81,7 @@ Traffic between your device and LotJitsu is encrypted with TLS. Passwords are ha
 - **Access and portability:** you can download your data from the account settings page, and your export packages are standard files that work without us.
 - **Correction:** you can edit your account information at any time.
 - **Deletion:** you can delete your account at any time, in the app (Settings, then Delete account) or on the website (account settings). You do not need a password to do it. If you can no longer sign in, email support@lotjitsu.com from the address on the account, or use lotjitsu.com/delete-account, and we will delete it for you.
-- **What deletion does:** your name and email address are removed from the account at once and every sign-in is ended, so nobody can use the account again. Your folders, catalogs, lots and photographs are removed on the schedule above. We keep invoices and payment records, and the record of which Terms you accepted, for as long as tax and accounting law requires, and support conversations for up to two years; none of these can be used to sign in.
+- **What deletion does:** your name and email address are removed from the account at once and every sign-in is ended, so nobody can use the account again. Your folders, catalogs, lots and photographs are removed on the schedule above. Your lot tag company icon, business name and label files are deleted at once. We keep invoices and payment records, and the record of which Terms you accepted, for as long as tax and accounting law requires, and support conversations for up to two years; none of these can be used to sign in.
 - Depending on where you live, you may have additional legal rights, for example to access, correct, port or delete your information, or to object to how it is processed. Residents of California and of the European Union and United Kingdom have such rights by law. Contact us and we will respond to any request the law gives you.
 
 ## 9. Children
