@@ -1,8 +1,8 @@
 # LotJitsu Privacy Policy
 
 **Version:** 1.2.3
-**Effective date:** [set on release day]
-**Status:** Draft
+**Effective date:** December 30, 2026
+**Status:** Final
 
 This Privacy Policy explains how LotJitsu, L.L.C. ("LotJitsu," "we," "us") collects, uses, and shares information when you visit lotjitsu.com or use the LotJitsu application and related services.
 
