@@ -4,6 +4,15 @@ All notable changes to the documents in this repository.
 
 ## Terms of Service
 
+### 1.3.0 (2026-10-14)
+
+- Effective date set to October 14, 2026. Status: Final.
+- Section 3 is now "Subscriptions, renewals, and billing", in eight parts: subscription terms; automatic renewal and recurring-charge authorization; payment methods, processing, and nonpayment; cancellation; refunds; pricing and plan changes; taxes, invoices, and billing records; billing disputes and chargebacks.
+- Nonpayment: notice of the unpaid amount and at least seven calendar days to resolve it before paid features are suspended.
+- Refunds: charges are nonrefundable except as stated or required by law; the corrections and exceptions, how to ask, and how refunds are paid are now written down.
+- Price increases and material reductions in a paid plan's capacity: at least 30 calendar days' notice by email, applied no earlier than a renewal after that.
+- Service changes, account deletion, termination, updates to the Terms, and governing law now refer to the new billing sections and to rights that cannot be waived; material changes to the Terms get advance notice by email.
+
 ### 1.2.1 (2026-10-12)
 
 - Plans and payment: the no-commission sentence drops the auction vocabulary ("hammer price", "buyer's premium") for "sale price" and "any premium" (owner, 2026-10-12: the product's vocabulary is catalogs and sellers). Wording only; no change in meaning.
@@ -28,6 +37,15 @@ All notable changes to the documents in this repository.
 - Initial draft. Pending legal review; effective date set at launch.
 
 ## Privacy Policy
+
+### 1.2.3 (2026-12-30)
+
+- Effective date set to December 30, 2026. Status: Final.
+- Lot tags: the company icon and business name saved for lot tags, and a copy of each tag file, are now described. Tag files are kept for one year; all three are deleted at once when the account is deleted.
+
+### 1.2.2 (published with 1.2.3, 2026-12-30)
+
+- Analytics runs by default except in the European Union, the European Economic Area, the United Kingdom and Switzerland, where it runs only after an opt-in. Before, it ran by default only in the United States. Google Ads measurement is unchanged (United States only).
 
 ### 1.2.1 (2026-11-14)
 

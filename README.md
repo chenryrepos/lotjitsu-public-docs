@@ -4,8 +4,8 @@ Canonical, versioned source for LotJitsu's customer-facing legal documents.
 
 | Document | Current version | Effective date |
 | --- | --- | --- |
-| [Terms of Service](terms-of-service.md) | 1.2.1 | October 12, 2026 |
-| [Privacy Policy](privacy-policy.md) | 1.2.1 | November 14, 2026 |
+| [Terms of Service](terms-of-service.md) | 1.3.0 | October 14, 2026 |
+| [Privacy Policy](privacy-policy.md) | 1.2.3 | December 30, 2026 |
 
 ## How versioning works
 
@@ -16,6 +16,6 @@ Canonical, versioned source for LotJitsu's customer-facing legal documents.
 
 ## Status
 
-**Final.** Version 1.1.0 of both documents is effective October 1, 2026.
+**Final.** The current version and effective date of each document are in the table above.
 
 A definitive statement on AI model training and customer photos is deliberately absent pending an owner decision. Do not add one to either document until that decision is made.
